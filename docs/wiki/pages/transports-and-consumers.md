@@ -22,6 +22,10 @@ Compare [`steam-puck-interface-selection`](https://github.com/anderstvoss/contro
 
 The differences are material to Sony Steam gyro ([`ds-l0-dummy-hcd-steam-gyro-contrast`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/claim/ds-l0-dummy-hcd-steam-gyro-contrast.json)), Puck slot discovery ([`steam-puck-interface-selection`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/claim/steam-puck-interface-selection.json)) and Xbox 360 native-vs-standard HID ([`x360-l0-consumer-exp0016-hid-usage-correction`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/claim/x360-l0-consumer-exp0016-hid-usage-correction.json)).
 
+## vg implementation status (pre-release)
+
+The strategies above are general engineering alternatives, not a list of constructible vg targets. At the [pinned support matrix](https://github.com/anderstvoss/virtualgamepad/blob/6834a2787454fb764024889b181ae54252d3e5b0/docs/CONTROLLER_SUPPORT.md), `linux.uinput`, `linux.uhid.usb`, `linux.uhid.bluetooth` and opt-in `linux.usbip.usb-audio` exist only for the families listed in the [compatibility crosswalk](virtualgamepad-compatibility.md). `linux.dummy_hcd.usb-hid` is declared for four families but refused by normal creation; real radio is deferred for all. Each usable family-level target is WIP, independently of the per-function evidence grade.
+
 ## SDL and other consumers
 
 SDL often has **separate** HIDAPI and evdev code paths. A GUID or name matching one controller family does not show that a specific native decoder handled the input. Treat startup, report modes, mapping, sensor availability and output support as independent observations. The [SDL3 HIDAPI hint](https://wiki.libsdl.org/SDL3/SDL_HINT_JOYSTICK_HIDAPI) and [enhanced-report hint](https://wiki.libsdl.org/SDL3/SDL_HINT_JOYSTICK_ENHANCED_REPORTS) document current configuration; these are **supplementary public references**, not evidence that a corpus host test used them.
