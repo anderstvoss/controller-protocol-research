@@ -2,7 +2,7 @@
 
 > **Reviewed corpus:** 2026-11-09. A source parser, compatibility shim or virtual-host acceptance does not establish native physical hardware fidelity.
 
-**Registry:** [Xbox 360 standard-HID controller](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/controller/xbox360.json). The corpus contains two **distinct interfaces**: (1) virtualgamepad's intentionally generic HID/evdev personality, and (2) source descriptions of genuine Microsoft **vendor-specific XUSB**.
+**Registry:** [Xbox 360 standard-HID controller](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/controller/xbox360.json). The corpus contains two **distinct interfaces**: (1) vg's deliberately standard-HID/evdev personality, and (2) source descriptions of genuine Microsoft **vendor-specific XUSB**. At the [pinned vg support matrix](https://github.com/anderstvoss/virtualgamepad/blob/6834a2787454fb764024889b181ae54252d3e5b0/docs/CONTROLLER_SUPPORT.md), `linux.uinput`, `linux.uhid.usb` and opt-in `linux.usbip.usb-audio` are usable WIP targets; `linux.dummy_hcd.usb-hid` is declared but refused. Bluetooth UHID is undeclared and native XUSB is not implemented.
 
 ## Pages
 
