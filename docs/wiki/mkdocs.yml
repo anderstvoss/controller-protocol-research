@@ -14,6 +14,7 @@ plugins:
 nav:
   - Home: index.md
   - Controller library: controllers.md
+  - virtualgamepad compatibility: virtualgamepad-compatibility.md
   - Evidence methodology: methodology.md
   - Transport and consumers: transports-and-consumers.md
   - HID and audio association: audio-association.md
