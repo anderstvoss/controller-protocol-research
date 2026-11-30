@@ -6,7 +6,7 @@
 
 ## Target: a simulated USB receiver, not just four input event nodes
 
-The intended **`dummy_hcd` virtual Puck** should present a coherent composite USB device so consumers can enumerate its expected interfaces and issue real control/interrupt transfers. The interface/endpoint layout must be established from physical or suitable pinned source evidence; merely copying an OpenPuck HID descriptor is insufficient for full USB fidelity. [`steam-puck-interface-selection`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/claim/steam-puck-interface-selection.json), [`sc2-gap-puck-usb-descriptors`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/claim/sc2-gap-puck-usb-descriptors.json).
+A proposed **virtual Puck over a USB gadget** would need to present a coherent composite USB device so consumers can enumerate its expected interfaces and issue real control/interrupt transfers. The interface/endpoint layout must be established from physical or suitable pinned source evidence; merely copying an OpenPuck HID descriptor is insufficient for full USB fidelity. [`steam-puck-interface-selection`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/claim/steam-puck-interface-selection.json), [`sc2-gap-puck-usb-descriptors`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/claim/sc2-gap-puck-usb-descriptors.json).
 
 A useful decomposition is:
 
@@ -19,6 +19,8 @@ A useful decomposition is:
 ## Reuse OpenPuck deliberately
 
 OpenPuck's pinned external mode uses **`28de:1304`** ([`puck-current`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/claim/puck-current.json)) and creates four HID slots ([`sc2-migration-openpuck-slots`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/claim/sc2-migration-openpuck-slots.json)). It offers a concrete porting candidate for feature exchange and slot semantics, but expected output must be compared with real Puck captures and with Linux/SDL requirements. Avoid copying upstream code into the CC-BY-4.0 evidence data; review its own license and the destination code license separately. Source record: [`openpuck`](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/records/source/openpuck.json).
+
+At the [vg pre-release pin](https://github.com/anderstvoss/virtualgamepad/blob/6834a2787454fb764024889b181ae54252d3e5b0/docs/CONTROLLER_SUPPORT.md), Puck is a deferred separate receiver concept, not an emulated family or a declared Steam Controller 2026 target. The current `linux.dummy_hcd.usb-hid` declarations in other families reject creation; this chapter describes a future architecture, not an available vg transport.
 
 ## Consumer-specific acceptance
 
