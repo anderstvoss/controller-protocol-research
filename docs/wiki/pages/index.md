@@ -7,6 +7,7 @@ This is a **curated engineering interpretation**, not a live rendering of every 
 ## Start here
 
 - [Controller library](controllers.md) — registered controller/family/interface entries.
+- [virtualgamepad compatibility](virtualgamepad-compatibility.md) — pre-release implementation inventory and separate corpus evidence categories.
 - [Latest research additions](changelog.md) — chapter updates, evidence scope and snapshot history.
 - [How to interpret evidence](methodology.md) — evidence roles, standards of proof, provenance and conflicts.
 - [Controller/audio association](audio-association.md) — separate HID and sound-card discovery, USB ancestry, unknown Steam/Proton association.
