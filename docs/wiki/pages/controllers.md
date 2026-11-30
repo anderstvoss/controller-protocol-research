@@ -2,6 +2,8 @@
 
 The registry distinguishes controllers, families, compatibility emulators and host-interface concepts. A family claim does not automatically apply to every model or revision.
 
+The [virtualgamepad compatibility crosswalk](virtualgamepad-compatibility.md) separates implemented families and declared targets from the wider research registry; this library is not a list of emulated controllers.
+
 ## Valve
 
 - [Steam Controller (2026)](controllers/steam-controller-2026/index.md) — direct HID, native inputs, lizard mode, feature/output traffic, consumer arbitration; [Bluetooth/HOGP consumer evidence](controllers/steam-controller-2026/bluetooth-and-uhid.md) and [virtual kernel/evdev test](controllers/steam-controller-2026/virtual-kernel-evdev.md).
