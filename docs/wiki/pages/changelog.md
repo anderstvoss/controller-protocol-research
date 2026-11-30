@@ -1,5 +1,11 @@
 # Wiki editorial changelog
 
+## 2026-11-30 — pre-release virtualgamepad alignment (w1c-wiki-vg)
+
+- Reviewed vg main at [`6834a2787454fb764024889b181ae54252d3e5b0`](https://github.com/anderstvoss/virtualgamepad/commit/6834a2787454fb764024889b181ae54252d3e5b0), not the Alpha 2 release.
+- Added the [29-entry compatibility crosswalk](virtualgamepad-compatibility.md), including declared/refused targets, family-level WIP and the strongest corpus category with a scoped claim link. Historical experimental evidence retains its original revision and role. No new experiment or evidence promotion.
+- Final release alignment remains pending.
+
 ## 2026-11-25 — Alpha 2 preparation corpus catch-up
 
 **Latest reviewed corpus:** [`eb7887bf1aacc1b0baf6f5e973cac2ee41090c4e`](https://github.com/anderstvoss/controller-protocol-research/commit/eb7887bf1aacc1b0baf6f5e973cac2ee41090c4e); previous snapshot `e8cca52c51f76c95b72c3bf6d27a9c04d854e9e7`.
