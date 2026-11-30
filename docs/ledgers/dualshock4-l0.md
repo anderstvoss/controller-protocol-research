@@ -74,3 +74,14 @@ The adapter uses one DS4 HID output path for lightbar and rumble; the reviewed w
 ## P9b: Bluetooth-bus UHID consumer evidence — 2026-11-20
 
 Source-only supplement: `ds4-bt-consumer-input-envelope`, `ds4-bt-consumer-output-effects`, `ds4-bt-consumer-calibration-open` and `ds4-bt-consumer-identity-uniq`. All four have `evidence_role: consumer`, `transport: source_only`, `experiments: []`. Ranked gaps and limitations: [p9b brief](../p9b-ds4-bt-uhid.md). Linux [input report/CRC](https://github.com/torvalds/linux/blob/4056b3c9d3c92ea45955641dbafeb9b960e146ef/drivers/hid/hid-playstation.c#L2389-L2454), [output report/CRC](https://github.com/torvalds/linux/blob/4056b3c9d3c92ea45955641dbafeb9b960e146ef/drivers/hid/hid-playstation.c#L2277-L2386), [calibration](https://github.com/torvalds/linux/blob/4056b3c9d3c92ea45955641dbafeb9b960e146ef/drivers/hid/hid-playstation.c#L1938-L2033), SDL [feature requests](https://github.com/libsdl-org/SDL/blob/535d80badefc83c5c527ec5748f2a20d6a9310fe/src/joystick/hidapi/SDL_hidapi_ps4.c#L462-L647) and [effects/CRC](https://github.com/libsdl-org/SDL/blob/535d80badefc83c5c527ec5748f2a20d6a9310fe/src/joystick/hidapi/SDL_hidapi_ps4.c#L924-L973) are the only primary consumer sources. No experiment, host run or physical device capture was performed. Exact retail BT descriptor, pairing, feature payload data and actual output response remain unknown. This does not promote any acceptance cell.
+
+## Lightbar and blink (vg #287)
+
+| Question | Finding at pinned source revision | Claim IDs |
+| --- | --- | --- |
+| How many LEDs does the DS4 have? | One RGB lightbar with hardware blink. Linux registers red, green, blue and global LED class devices, and only global implements blink. No player or mute LEDs are represented in these consumers. | `ds4-l0-led-inventory` |
+| Where is blink in USB 0x05? | Flag 0x04 in valid_flag0 (byte 1). On duration at byte 9 and off duration at byte 10, in centiseconds, capped at 255 by Linux. | `ds4-l0-led-usb05-blink` |
+| Where is blink in Bluetooth 0x11? | The same common block, shifted by two bytes: flag at byte 3, RGB at 8-10, on/off at 11 and 12, with a trailing CRC32. SDL never sets the blink flag over Bluetooth. | `ds4-l0-led-bt11-leds` |
+| What colour does a host set by default? | Linux uses four player colours, and SDL uses seven player-index colours unless the application sets one. Neither blinks by default. | `ds4-l0-led-consumer-defaults` |
+
+All four claims are consumer evidence, transport `source_only`, with no physical run. The brief is [`docs/ds4-led-blink.md`](../ds4-led-blink.md).

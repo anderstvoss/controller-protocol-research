@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "ds4-l0-led-bt11-leds",
+  "statement": "In the consumers' Bluetooth output report 0x11, the same common block follows the report ID, hardware-control and audio-control bytes, so valid_flag0 is wire byte 3, red, green and blue are bytes 8-10 and blink on/off are bytes 11 and 12, with a trailing CRC32. Linux writes blink fields under flag 0x04 on both transports; SDL's Bluetooth path sets only flags 0x03, so it never updates blink over Bluetooth.",
+  "status": "source_supported",
+  "applicability": {
+    "controller": "dualshock4",
+    "revision": "research revisions: Linux 4056b3c, SDL 535d80b; retail revision unknown",
+    "firmware": "not measured",
+    "transport": "source_only",
+    "scope": "hid-playstation.c 508-539 (common and Bluetooth layout), 2277-2300 (per-transport report setup), 2357-2373 (blink fields and Bluetooth hardware control); SDL_hidapi_ps4.c 948-950 (Bluetooth flags 0x03). Physical Bluetooth blink untested."
+  },
+  "sources": [
+    "audio-linux-hid-playstation",
+    "audio-sdl-ps4"
+  ],
+  "experiments": [],
+  "conflicts_with": [],
+  "supersedes": [],
+  "rejection_scope": null,
+  "evidence_role": "consumer"
+}

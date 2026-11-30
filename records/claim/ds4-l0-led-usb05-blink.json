@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "ds4-l0-led-usb05-blink",
+  "statement": "In the consumers' USB output report 0x05, valid_flag0 bit 0x04 marks the lightbar blink fields; red, green and blue sit at wire bytes 6-8 and blink on/off durations at wire bytes 9 and 10 (counting the report ID as byte 0). Linux treats the durations as centiseconds capped at 255, converts LED-class milliseconds by dividing by 10, defaults a zero request to 50/50 and clears blink when brightness is set to zero.",
+  "status": "source_supported",
+  "applicability": {
+    "controller": "dualshock4",
+    "revision": "research revisions: Linux 4056b3c, SDL 535d80b; retail revision unknown",
+    "firmware": "not measured",
+    "transport": "source_only",
+    "scope": "hid-playstation.c 390-399 (valid flags and 255 cs cap), 508-529 (common and USB layout), 2209-2235 (blink units and default), 2257-2266 (brightness 0 cancels blink), 2357-2361 (blink fields written only with flag 0x04); SDL_hidapi_ps4.c 116-117 and 955-956 (USB flags 0x07 include blink validity with SDL's delay fields). Physical blink timing untested."
+  },
+  "sources": [
+    "audio-linux-hid-playstation",
+    "audio-sdl-ps4"
+  ],
+  "experiments": [],
+  "conflicts_with": [],
+  "supersedes": [],
+  "rejection_scope": null,
+  "evidence_role": "consumer"
+}
