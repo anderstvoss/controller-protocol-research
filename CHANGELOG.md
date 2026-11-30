@@ -7,6 +7,8 @@ affected schema's `schema_version`.
 
 ## Unreleased
 
+- Pin DualShock 4 lightbar inventory, USB 0x05 and Bluetooth 0x11 blink fields (centiseconds, valid_flag0 0x04) and consumer default colours from Linux and SDL; source only, no physical run (virtualgamepad #287).
+
 - Capture and compare the retail Wii Remote Plus RVL-036 descriptor for the RVL-CNT-01 Bluetooth identity over SDP and bound hidraw.
 
 - Pin Linux v6.11/v6.12/v7.3 source-only USB gadget HID and UAC composite evidence: GET_REPORT ioctl scope, configurable UAC1/UAC2 controls, configfs limits and dummy_hcd's missing isochronous transfers; preserve unverified per-family matching and not-run host checks.

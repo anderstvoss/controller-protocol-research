@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "ds4-l0-led-consumer-defaults",
+  "statement": "Default DS4 lightbar colours are consumer policy, not device state: Linux enables the lightbar and picks one of four per-player colours from the device's player ID at probe, while SDL picks one of seven player-index colours whenever the application has not set an explicit colour. Neither consumer starts a blink by default.",
+  "status": "source_supported",
+  "applicability": {
+    "controller": "dualshock4",
+    "revision": "research revisions: Linux 4056b3c, SDL 535d80b; retail revision unknown",
+    "firmware": "not measured",
+    "transport": "source_only",
+    "scope": "hid-playstation.c 2699-2719 (four player colours, lightbar enabled), 2843-2849 (applied after player ID assignment); SDL_hidapi_ps4.c 234-257 (seven player colours), 667-674 (explicit colour or player default). Retail power-on colour untested."
+  },
+  "sources": [
+    "audio-linux-hid-playstation",
+    "audio-sdl-ps4"
+  ],
+  "experiments": [],
+  "conflicts_with": [],
+  "supersedes": [],
+  "rejection_scope": null,
+  "evidence_role": "consumer"
+}
