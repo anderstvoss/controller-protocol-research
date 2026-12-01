@@ -22,7 +22,7 @@ Relevant source-scoped claims: [`audio-wii-dolphin-pcm-adpcm-rate`](https://gith
 
 ## Emulation implications
 
-The [pinned vg Wii package](https://github.com/anderstvoss/virtualgamepad/blob/6834a2787454fb764024889b181ae54252d3e5b0/docs/WII_REMOTE.md) explicitly refuses speaker playback on its supported uinput and Bluetooth-bus UHID targets. Retaining protocol/control intent or handling the shared rumble bit is not decoded speaker-audio output or audio acceptance.
+The [pinned vg Wii package](https://github.com/anderstvoss/virtualgamepad/blob/63bb34d680d191df60de7f5493b4081538d31fe5/docs/WII_REMOTE.md) explicitly refuses speaker playback on its supported uinput and Bluetooth-bus UHID targets. The in-process V2a journal records accepted host commands, including the shared rumble bit in report `0x18`, but diagnoses the speaker payload as unsupported. Existing speaker control behavior is unchanged. Neither journaling nor retained protocol/control intent is decoded speaker-audio output or audio acceptance ([vg API migration](https://github.com/anderstvoss/virtualgamepad/blob/63bb34d680d191df60de7f5493b4081538d31fe5/docs/ALPHA_API_MIGRATION.md)).
 
 Treat IR, speaker and rumble as **bidirectional protocol features**, not extra SDL buttons. Reserve independent state for speaker sample queues, output rate, IR point population and power/LED reports. A missing real IR or speaker reference should be explicitly flagged rather than silently synthesized as physically calibrated.
 
