@@ -17,11 +17,11 @@ class DualShock4L0Ledger(unittest.TestCase):
 
     def test_claim_counts_scopes_and_conflict(self):
         claims = self.claims()
-        self.assertEqual(len(claims), 26)
+        self.assertEqual(len(claims), 30)
         self.assertEqual(Counter(c["evidence_role"] for c in claims),
-                         {"device": 13, "consumer": 13})
+                         {"device": 13, "consumer": 17})
         self.assertEqual(Counter(c["status"] for c in claims),
-                         {"source_supported": 17, "unknown": 8, "conflicted": 1})
+                         {"source_supported": 21, "unknown": 8, "conflicted": 1})
         self.assertTrue(all(c["applicability"]["controller"] == "dualshock4"
                             and c["applicability"]["transport"] == "source_only"
                             and c["sources"] and c["experiments"] == [] for c in claims))
@@ -57,7 +57,7 @@ class DualShock4L0Ledger(unittest.TestCase):
                      if c["id"] == "dualshock4")
         self.assertEqual(before["category"], after["category"])
         self.assertEqual(before["consumer_category"], after["consumer_category"])
-        self.assertEqual(sum(after["claims"].values()) - sum(before["claims"].values()), 26)
+        self.assertEqual(sum(after["claims"].values()) - sum(before["claims"].values()), 30)
         print("\n| Controller | Device before → after | Consumer before → after | Claims before → after |")
         print("| --- | --- | --- | --- |")
         print(f"| dualshock4 | {before['category']} → {after['category']} | "

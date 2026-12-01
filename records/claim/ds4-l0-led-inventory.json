@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "ds4-l0-led-inventory",
+  "statement": "Linux hid-playstation models the DualShock 4 as one RGB lightbar with hardware blink, exposed as red, green, blue and a global LED class device where only the global device implements blink; neither Linux nor SDL defines DS4 player-indicator or mute LEDs.",
+  "status": "source_supported",
+  "applicability": {
+    "controller": "dualshock4",
+    "revision": "research revisions: Linux 4056b3c, SDL 535d80b; retail revision unknown",
+    "firmware": "not measured",
+    "transport": "source_only",
+    "scope": "hid-playstation.c 2188-2269 (brightness and blink callbacks), 2730-2747 (lightbar LED inventory), 2833-2849 (registration and default colour); SDL_hidapi_ps4.c 105-125 (effects fields: one RGB triple plus on/off delay). Physical LED count and diffuser behaviour untested."
+  },
+  "sources": [
+    "audio-linux-hid-playstation",
+    "audio-sdl-ps4"
+  ],
+  "experiments": [],
+  "conflicts_with": [],
+  "supersedes": [],
+  "rejection_scope": null,
+  "evidence_role": "consumer"
+}
