@@ -1,8 +1,12 @@
 # Wiki editorial changelog
 
+## 2026-12-01 — virtualgamepad alignment refresh (w1d)
+
+- Rechecked vg main at [`63bb34d680d191df60de7f5493b4081538d31fe5`](https://github.com/anderstvoss/virtualgamepad/commit/63bb34d680d191df60de7f5493b4081538d31fe5), including DS4 USB blink, DualSense Bluetooth decode tests and the six-family bounded host-output journal. Added the four DS4 LED source claims pinned to research `1565eac873061d05182238f6adabefde5ec5be19`; no physical or acceptance promotion. Updated realization level labels and refreshed vg links. Wii speaker payload and Steam journal integration remain follow-ups.
+
 ## 2026-11-30 — pre-release virtualgamepad alignment (w1c-wiki-vg)
 
-- Reviewed vg main at [`6834a2787454fb764024889b181ae54252d3e5b0`](https://github.com/anderstvoss/virtualgamepad/commit/6834a2787454fb764024889b181ae54252d3e5b0), not the Alpha 2 release.
+- Reviewed vg main at `6834a27…` (historical w1c pin), not the Alpha 2 release.
 - Added the [29-entry compatibility crosswalk](virtualgamepad-compatibility.md), including declared/refused targets, family-level WIP and the strongest corpus category with a scoped claim link. Historical experimental evidence retains its original revision and role. No new experiment or evidence promotion.
 - Final release alignment remains pending.
 
