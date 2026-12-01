@@ -6,6 +6,8 @@ This page distinguishes compiled virtualgamepad (vg) targets from research-corpu
 
 See the pinned [vg support matrix](https://github.com/anderstvoss/virtualgamepad/blob/63bb34d680d191df60de7f5493b4081538d31fe5/docs/CONTROLLER_SUPPORT.md), [compiled registry](https://github.com/anderstvoss/virtualgamepad/blob/63bb34d680d191df60de7f5493b4081538d31fe5/crates/gr-curated-controllers/src/registry.rs) and [acceptance manifest checks](https://github.com/anderstvoss/virtualgamepad/blob/63bb34d680d191df60de7f5493b4081538d31fe5/crates/gr-curated-controllers/tests/acceptance_manifests.rs).
 
+The [cleanup audit](https://github.com/anderstvoss/virtualgamepad/blob/63bb34d680d191df60de7f5493b4081538d31fe5/reviews/alpha2-code-cleanup-audit.md) includes follow-up review of reserved registry metadata in the cited compiled registry; it is a historical maintenance assessment, not a change to the target inventory or acceptance evidence.
+
 ## Registry crosswalk
 
 Corpus snapshot: [wiki catch-up head `bf982c7b12942fb6cfb8b1f1377d0c4a0c46c952`](https://github.com/anderstvoss/controller-protocol-research/commit/bf982c7b12942fb6cfb8b1f1377d0c4a0c46c952). The evidence column is the stronger of the separate device and consumer categories in [tools/status.py](https://github.com/anderstvoss/controller-protocol-research/blob/bf982c7b12942fb6cfb8b1f1377d0c4a0c46c952/tools/status.py); each link identifies an actual claim and its role. It is not a new status assignment, a family-wide physical verdict, or vg acceptance. The categories and ordering are No evidence, Evidence in progress, Source evidence and Physical evidence. Only a physical-status claim can reach the last category. The corpus's source-supported virtual consumer observations remain Source evidence.
