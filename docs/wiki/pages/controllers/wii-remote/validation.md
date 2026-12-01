@@ -23,7 +23,7 @@
 
 **Original lab records:** [W5 gyro diagnosis](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/docs/wii-w5-gyro-diagnosis.md), [fresh Plus follow-up](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/docs/wii-w9i-fresh-plus.md), [status edges and choices](https://github.com/anderstvoss/controller-protocol-research/blob/ab74f66274589a7229633f0fe8654490c3d19a12/docs/wii-motionplus-activation-status.md).
 
-**Current vg target scope:** [the Wii package](https://github.com/anderstvoss/virtualgamepad/blob/6834a2787454fb764024889b181ae54252d3e5b0/docs/WII_REMOTE.md) declares `linux.uinput` and `linux.uhid.bluetooth`, both family-level WIP. USB-bus UHID is fixture-only, not a compiled production target, and true Bluetooth remains deferred. Recognition, bounded consumer results, and physical descriptor correspondence are different evidence axes; the later retail-descriptor probe did not qualify consumer acceptance.
+**Current vg target scope:** [the Wii package](https://github.com/anderstvoss/virtualgamepad/blob/63bb34d680d191df60de7f5493b4081538d31fe5/docs/WII_REMOTE.md) declares `linux.uinput` and `linux.uhid.bluetooth`, both family-level WIP. USB-bus UHID is fixture-only, not a compiled production target, and true Bluetooth remains deferred. Recognition, bounded consumer results, and physical descriptor correspondence are different evidence axes; the later retail-descriptor probe did not qualify consumer acceptance.
 
 ## Alpha 2 polish virtual descriptor comparison
 
