@@ -23,7 +23,7 @@ Steam's udev rule grants device access, **not** a guarantee that its closed clie
 
 ## Possible future virtualgamepad design
 
-Neither Joy-Con half nor the combined family is registered in [vg at the pre-release pin](https://github.com/anderstvoss/virtualgamepad/blob/6834a2787454fb764024889b181ae54252d3e5b0/docs/CONTROLLER_SUPPORT.md). The following is a design proposal, not an implemented vg capability.
+Neither Joy-Con half nor the combined family is registered in [vg at the pre-release pin](https://github.com/anderstvoss/virtualgamepad/blob/63bb34d680d191df60de7f5493b4081538d31fe5/docs/CONTROLLER_SUPPORT.md). The following is a design proposal, not an implemented vg capability.
 
 Model **two independently identified halves** and optionally a coordinated *create/remove convenience operation*. Let the chosen consumer combine when appropriate. Avoid exposing a third 2008 physical-HID personality by default, since doing so can duplicate inputs and confuse binding. For USB Charging Grip a separate USB composite realization must be researched, rather than relabeling the Bluetooth pair.
 
