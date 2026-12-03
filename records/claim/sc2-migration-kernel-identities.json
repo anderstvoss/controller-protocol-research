@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "sc2-migration-kernel-identities",
-  "statement": "The pinned kernel lists wired1302,BLE1303,Puck1304 and internal-receiver1305 Valve identities on the appropriate USB/Bluetooth buses.",
+  "statement": "The pinned kernel lists wired 1302, BLE 1303, Puck 1304 and internal-receiver 1305 Valve identities on the appropriate USB/Bluetooth buses.",
   "status": "source_supported",
   "applicability": {
     "controller": "steam-controller-2026",

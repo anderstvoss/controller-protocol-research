@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "sc2-migration-openpuck-identities",
-  "statement": "Pinned OpenPuck selects28de:1304 for external Puck emulation and28de:1305 for internal-receiver emulation.",
+  "statement": "Pinned OpenPuck selects 28de:1304 for external Puck emulation and 28de:1305 for internal-receiver emulation.",
   "status": "source_supported",
   "applicability": {
     "controller": "openpuck-firmware",

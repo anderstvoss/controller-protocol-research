@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "wii-c5-evdev-native-values",
-  "statement": "The pinned hid-wiimote module decoders report native integer values even when they exceed advertised ABS bounds: accelerometers subtract512, Nunchuk sticks subtract128, Classic right axes and triggers expand five bits by2, and MotionPlus applies its fast/slow scale. The input core defuzzes rather than clipping these values. All-ones no-point IR bytes decode to1023/1023. A parity realization must preserve these consumer values rather than silently clamp or conflate missing points with visible edge coordinates.",
+  "statement": "The pinned hid-wiimote module decoders report native integer values even when they exceed advertised ABS bounds: accelerometers subtract 512, Nunchuk sticks subtract 128, Classic right axes and triggers expand five bits by 2, and MotionPlus applies its fast/slow scale. The input core defuzzes rather than clipping these values. All-ones no-point IR bytes decode to 1023/1023. A parity realization must preserve these consumer values rather than silently clamp or conflate missing points with visible edge coordinates.",
   "status": "source_supported",
   "applicability": {
     "controller": "wii-remote",

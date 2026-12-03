@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "wii-w7-evtest-consumer-result",
-  "statement": "Evtest1.35 on the exact-owned MotionPlus node receives changing ABS_RX/RY/RZ over12seconds with MP-only kernel mode04. Both raw drive vectors produce the recorded signed extrema. This is repeatability of virtual kernel delivery, not radio, physical fidelity or calibration.",
+  "statement": "Evtest1.35 on the exact-owned MotionPlus node receives changing ABS_RX/RY/RZ over 12 seconds with MP-only kernel mode04. Both raw drive vectors produce the recorded signed extrema. This is repeatability of virtual kernel delivery, not radio, physical fidelity or calibration.",
   "status": "inferred",
   "applicability": {
     "controller": "wii-remote",
