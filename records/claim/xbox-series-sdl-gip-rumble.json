@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "xbox-series-sdl-gip-rumble",
-  "statement": "Pinned SDL separately constructs a thirteen-byte wired GIP rumble message using command0x09 and four amplitude fields.",
+  "statement": "Pinned SDL separately constructs a thirteen-byte wired GIP rumble message using command 0x09 and four amplitude fields.",
   "status": "source_supported",
   "applicability": {
     "controller": "xbox-series",

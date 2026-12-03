@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "wii-w7-retroarch-consumer-result",
-  "statement": "RetroArch1.20.0 Debian udev joypad receives changing core buttons and Nunchuk axes/buttons from both UHID and uinput in an original no-content diagnostic core. All8 accel/gyro activation requests return false; held owned FDs at4/8seconds are core and Nunchuk only. Installed1.20.0 source has no udev joypad sensor callbacks, unlike the newer surveyed RXYZ fallback; that branch is not blamed. Generic mapping passes only for these bindings and profiles; no gyro or complete printed-label acceptance.",
+  "statement": "RetroArch1.20.0 Debian udev joypad receives changing core buttons and Nunchuk axes/buttons from both UHID and uinput in an original no-content diagnostic core. All 8 accel/gyro activation requests return false; held owned FDs at 4/8 seconds are core and Nunchuk only. Installed1.20.0 source has no udev joypad sensor callbacks, unlike the newer surveyed RXYZ fallback; that branch is not blamed. Generic mapping passes only for these bindings and profiles; no gyro or complete printed-label acceptance.",
   "status": "inferred",
   "applicability": {
     "controller": "wii-remote",

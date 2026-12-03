@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "wii-c5-memory-errors",
-  "statement": "Pinned Dolphin uses wire error0 for success,4 busy,6 invalid space,7 nonresponding I2C slave and8 invalid EEPROM address. Writes of1..16 bytes receive ACK; read failures have a0xf length nibble and zero payload. This is emulator policy, not physical negative-response validation.",
+  "statement": "Pinned Dolphin uses wire error 0 for success,4 busy,6 invalid space,7 nonresponding I2C slave and 8 invalid EEPROM address. Writes of 1..16 bytes receive ACK; read failures have a 0xf length nibble and zero payload. This is emulator policy, not physical negative-response validation.",
   "status": "source_supported",
   "applicability": {
     "controller": "wii-remote",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "wii-kernel-extension-init",
-  "statement": "The kernel extension path writes initialization values to0xa400f0 and0xa400fb, reads identification at0xa400fa and classifies extension IDs; this consumer path disables default encryption.",
+  "statement": "The kernel extension path writes initialization values to 0xa400f0 and 0xa400fb, reads identification at 0xa400fa and classifies extension IDs; this consumer path disables default encryption.",
   "status": "source_supported",
   "applicability": {
     "controller": "wii-remote",

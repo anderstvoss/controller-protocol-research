@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "xbox-series-sdl-bluetooth-report-roles",
-  "statement": "Pinned SDL Bluetooth fallback dispatch handles state report0x01, guide report0x02 and battery report0x04 on distinct paths.",
+  "statement": "Pinned SDL Bluetooth fallback dispatch handles state report 0x01, guide report 0x02 and battery report 0x04 on distinct paths.",
   "status": "source_supported",
   "applicability": {
     "controller": "xbox-series",
