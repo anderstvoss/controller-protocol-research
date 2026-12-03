@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "xbox-series-published-evdev-shape",
-  "statement": "The pinned public gamepadcapture fixture contains26 advertised controls and14 frames of observed post-driver evdev data, including KEY_RECORD and10-bit trigger domains. It is not raw USB/GIP or Bluetooth evidence.",
+  "statement": "The pinned public gamepadcapture fixture contains 26 advertised controls and 14 frames of observed post-driver evdev data, including KEY_RECORD and 10-bit trigger domains. It is not raw USB/GIP or Bluetooth evidence.",
   "status": "source_supported",
   "applicability": {
     "controller": "xbox-series",

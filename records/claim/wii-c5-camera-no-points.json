@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "wii-c5-camera-no-points",
-  "statement": "Pinned Dolphin initializes camera report bytes to0xff for absent points and inactive tracking. Full-mode blob size/bounds/intensity are emulator approximations and do not establish physical blob metadata.",
+  "statement": "Pinned Dolphin initializes camera report bytes to 0xff for absent points and inactive tracking. Full-mode blob size/bounds/intensity are emulator approximations and do not establish physical blob metadata.",
   "status": "source_supported",
   "applicability": {
     "controller": "wii-remote",

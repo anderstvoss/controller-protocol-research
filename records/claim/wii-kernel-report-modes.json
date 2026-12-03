@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "wii-kernel-report-modes",
-  "statement": "Pinned hid-wiimote names output rumble/LED/mode/memory requests and status0x20,read0x21,ACK0x22, input modes0x30..0x37,0x3d,0x3e and0x3f, with mode-specific dispatch sizes.",
+  "statement": "Pinned hid-wiimote names output rumble/LED/mode/memory requests and status 0x20, read 0x21, ACK 0x22, input modes 0x30..0x37, 0x3d, 0x3e and 0x3f, with mode-specific dispatch sizes.",
   "status": "source_supported",
   "applicability": {
     "controller": "wii-remote",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "xbox-series-xpad-axis-domains",
-  "statement": "The pinned xpad consumer exposes signed stick axes over -32768..32767, XboxOne triggers over0..1023 and hat axes over -1..1.",
+  "statement": "The pinned xpad consumer exposes signed stick axes over -32768..32767, XboxOne triggers over 0..1023 and hat axes over -1..1.",
   "status": "source_supported",
   "applicability": {
     "controller": "xbox-series",

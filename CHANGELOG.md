@@ -7,6 +7,8 @@ affected schema's `schema_version`.
 
 ## Unreleased
 
+- Correct missing word/number boundaries in claim, experiment and source prose (for example "output 0x86", "byte 2 bits 0-7" and "service 2 seconds"); identifiers, numeric values and evidence qualifications unchanged.
+
 - Pin DualShock 4 lightbar inventory, USB 0x05 and Bluetooth 0x11 blink fields (centiseconds, valid_flag0 0x04) and consumer default colours from Linux and SDL; source only, no physical run (virtualgamepad #287).
 
 - Capture and compare the retail Wii Remote Plus RVL-036 descriptor for the RVL-CNT-01 Bluetooth identity over SDP and bound hidraw.

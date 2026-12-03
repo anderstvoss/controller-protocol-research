@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "wii-kernel-bluetooth-match",
-  "statement": "The pinned hid-wiimote device table matches Nintendo057e:0306 and057e:0330 using Bluetooth-bus HID entries; local UHID must supply that bus metadata to match this consumer.",
+  "statement": "The pinned hid-wiimote device table matches Nintendo 057e:0306 and 057e:0330 using Bluetooth-bus HID entries; local UHID must supply that bus metadata to match this consumer.",
   "status": "source_supported",
   "applicability": {
     "controller": "wii-remote",
