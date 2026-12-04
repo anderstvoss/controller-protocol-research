@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "vg-alpha2-kalux-audio-dualsense-confirmation",
+  "kind": "virtual_host_run",
+  "status": "failed",
+  "sources": [
+    "audio-alsa-dualsense-hifi",
+    "audio-consumer-pipewire-alsa-udev",
+    "audio-consumer-wireplumber-alsa-monitor"
+  ],
+  "fixtures": [],
+  "procedure": "2026-12-03 to 2026-12-04 US Pacific. virtualgamepad 30a0d257d098f6430ca59baa5574a5acff207bf1. Linux 7.3.0-1-mainline, PipeWire 1.6.11, WirePlumber 0.5.19. Ran controller_audio dualsense 60 with audio-pipewire on linux.uhid.usb and ran usb_audio_acceptance and both ALSA directional latency examples for DualSense with audio-usbip,audio-pipewire, using the installed broker and pre-existing audio isolation. Used Samples ownership for continuity and latency. The UHID receipt sent 48 kHz S16 indexed synthetic markers with pw-cat through one direction at a time and evaluated a 60-second marker window after two seconds of warm-up. Historical evidence is recorded in vg-alpha2-kalux-audio-native-continuity and vg-alpha2-kalux-audio-real-usb-acceptance. See audio-dualsense-alsa-ucm-roles and audio-consumer-pipewire-alsa-udev-properties.",
+  "semantic_outcome": "The stock UHID smoke exited cleanly with zero frames read. The indexed direction trials failed continuity: playback delivered 2,879,360/2,880,000 markers (640 missing) and microphone delivered 2,875,008/2,880,000 (4,992 missing). Duplicate and out-of-order markers were zero. Both settled queue ledgers balanced. Playback counted 7,680 ingress rejects and 56 discontinuities across the complete run. The microphone source reported 184,320 zero-fill frames across startup, streaming and drain. Finite callback-demand reconciliation and UHID directional p99 remained unobserved. Real USB acceptance matched 288,000 playback and 144,000 microphone frames, with zero measured gaps and drops. Directional latency matched 144,000 frames each with zero misses, duplicates or invalid frames: playback p99 was 14.671 ms and microphone p99 was 15.087 ms, both below 20 ms. NativeClient playback dropouts remain an Alpha 2 limitation (virtualgamepad issue 448)."
+}

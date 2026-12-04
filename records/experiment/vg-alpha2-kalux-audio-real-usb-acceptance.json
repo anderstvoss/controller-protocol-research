@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "vg-alpha2-kalux-audio-real-usb-acceptance",
+  "kind": "virtual_host_run",
+  "status": "passed",
+  "sources": [
+    "audio-alsa-dualsense-hifi",
+    "audio-consumer-pipewire-alsa-udev",
+    "audio-consumer-wireplumber-alsa-monitor"
+  ],
+  "fixtures": [],
+  "procedure": "2026-11-23 US Pacific. virtualgamepad 0fdd6c48d2a7a9027cc7fb87ac4ff1e752eb1729. Linux 7.3.0-1-mainline, PipeWire 1.6.11, WirePlumber 0.5.19. Isolated the broker-owned emulated UAC2 card from the shared graph, ran usb_audio_acceptance and separate usb_audio_latency_alsa and usb_audio_latency_reverse trials for DualSense, DualShock 4 and Xbox 360. Three-second Samples-mode measurement windows. Historical run: https://github.com/anderstvoss/virtualgamepad/issues/143#issuecomment-7094959681 . See audio-consumer-pipewire-alsa-udev-properties and audio-consumer-wireplumber-alsa-node-identity for isolation context.",
+  "semantic_outcome": "Each family matched 288,000 playback and 144,000 microphone frames in acceptance, with zero measured gaps. Playback p99 was 14.784, 15.893 and 14.856 ms in family order. Microphone p99 was 15.064, 15.078 and 15.077 ms. The separate NativeClient playback probe failed for DualSense and Xbox 360. NativeClient playback dropouts remain an Alpha 2 limitation (virtualgamepad issue 448)."
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "vg-alpha2-kalux-audio-native-continuity",
+  "kind": "virtual_host_run",
+  "status": "passed",
+  "sources": [
+    "audio-alsa-dualsense-hifi",
+    "audio-consumer-pipewire-alsa-udev",
+    "audio-consumer-wireplumber-alsa-monitor"
+  ],
+  "fixtures": [],
+  "procedure": "2026-11-21 US Pacific. virtualgamepad 1336e9c1be0ca6dc9a33d24f6ce6016d540715d4. Linux 7.3.0-1-mainline, PipeWire 1.6.11, WirePlumber 0.5.19. On a native Linux host, sent indexed 48 kHz S16 markers through linux.uhid.usb in NativeClient mode, with one direction per trial, two seconds of warm-up, and 60 seconds measured. Three trials per direction for DualSense, DualShock 4 and Xbox 360. Historical run: https://github.com/anderstvoss/virtualgamepad/issues/145#issuecomment-7074368730 . See audio-dualsense-alsa-ucm-roles for the separate channel-role reference.",
+  "semantic_outcome": "All 18 marker windows and settled direction ledgers passed: 51,840,000 measured frames delivered without missing, duplicate or invalid markers. Delivered-marker p99 ranged from 2.949 to 21.628 ms, with one trial above 20 ms. Startup and drain counter ranges did not establish finite callback-demand conservation. NativeClient playback dropouts remain an Alpha 2 limitation (virtualgamepad issue 448)."
+}
