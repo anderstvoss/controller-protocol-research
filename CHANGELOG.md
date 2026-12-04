@@ -8,6 +8,7 @@ affected schema's `schema_version`.
 ## Unreleased
 
 - Record Alpha 2 cleanup 3 virtual host results for Wii retail-descriptor consumers, generic USB binding, and Steam DualSense motion.
+- Record native UHID audio continuity, Real USB Samples acceptance and directional p99, and the DualSense confirming rerun with measured UHID marker loss (virtualgamepad #143 and #145).
 
 - Correct missing word/number boundaries in claim, experiment and source prose (for example "output 0x86", "byte 2 bits 0-7" and "service 2 seconds"); identifiers, numeric values and evidence qualifications unchanged.
 
