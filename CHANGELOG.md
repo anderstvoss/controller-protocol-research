@@ -7,6 +7,8 @@ affected schema's `schema_version`.
 
 ## Unreleased
 
+- Record Alpha 2 cleanup 3 virtual host results for Wii retail-descriptor consumers, generic USB binding, and Steam DualSense motion.
+
 - Correct missing word/number boundaries in claim, experiment and source prose (for example "output 0x86", "byte 2 bits 0-7" and "service 2 seconds"); identifiers, numeric values and evidence qualifications unchanged.
 
 - Pin DualShock 4 lightbar inventory, USB 0x05 and Bluetooth 0x11 blink fields (centiseconds, valid_flag0 0x04) and consumer default colours from Linux and SDL; source only, no physical run (virtualgamepad #287).

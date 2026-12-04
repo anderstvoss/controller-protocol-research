@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "vg-alpha2-polish-cleanup3-generic-dualsense",
+  "kind": "virtual_host_run",
+  "status": "passed",
+  "sources": [
+    "xbox-cgap-kernel-hid-generic"
+  ],
+  "fixtures": [],
+  "procedure": "Virtualgamepad 3a6169cbf4bbbfa47e32d9142425028f5bc7b19b. Created three DualSense USB-bus UHID sessions after the operator enabled hid.ignore_special_drivers. Opened exact owned input and raw paths with SDL 3.4.20 and confirmed stock binding on a fresh session after the operator restored the original value.",
+  "semantic_outcome": "All three sessions bound hid-generic, had one directly openable evdev node, and opened through SDL evdev. None opened the exact owned hidraw path through the SDL HIDAPI probe. All owned HID parents were removed. A fresh session after parameter restoration bound playstation and was removed. The stock control also returned zero exact HIDAPI opens in this run."
+}

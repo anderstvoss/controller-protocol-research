@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "vg-alpha2-polish-cleanup3-steam-dualsense-gyro-usb",
+  "kind": "virtual_host_run",
+  "status": "blocked",
+  "sources": [
+    "dualsense-uhid-gyro-sdl-ps5-3418",
+    "audio-linux-hid-playstation"
+  ],
+  "fixtures": [],
+  "procedure": "Virtualgamepad 3a6169cbf4bbbfa47e32d9142425028f5bc7b19b. Qualified the Steam launch with a fresh Bluetooth-bus DualSense, primed a stable private synthetic identity for the measured transport, and reopened it. Matched the Steam file descriptor to owned hidraw, watched UHID requests and replies, and captured the Gyro Calibration display through a neutral, nine-second multi-axis, and neutral sequence.",
+  "semantic_outcome": "Steam held the owned usb hidraw node. UHID returned successful replies to 3 GET_REPORT requests for feature 0x05, two for 0x09 and two for 0x20. The provider received 13 asynchronous output reports with ID 0x02. The trace identified zero SET_REPORT requests and no dedicated motion-enable or rate command. All 1957 stimulated full input reports carried the expected motion with a progressing timestamp and one-byte counter. Steam displayed +200.0, -399.9 and -299.9 degrees per second and returned to zero on all axes. There were no type 147 errors during capture. The HID parent was removed. The cause of the cleanup 2 neutral display remains unresolved."
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "vg-alpha2-polish-cleanup3-wii-plus",
+  "kind": "virtual_host_run",
+  "status": "passed",
+  "sources": [
+    "wii-linux-header",
+    "wii-gap-dolphin-real-hidapi-e1d35f"
+  ],
+  "fixtures": [],
+  "procedure": "Virtualgamepad 3a6169cbf4bbbfa47e32d9142425028f5bc7b19b. Created one Plus TR (RVL-CNT-01-TR) on linux.uhid.bluetooth after host memory compaction. Used generated local identity and synthetic EEPROM. Granted and restored an ACL on the exact owned hidraw node.",
+  "semantic_outcome": "Wiimote completed probe and exposed owned evdev and hidraw nodes. The HID parent uniq matched typed identity. Four of four addressed EEPROM responses matched. SDL 3.4.20 default enumerated one owned evdev joystick and zero owned HIDAPI joysticks. Dolphin 2609 opened the exact owned hidraw node and connected a real slot using an isolated profile. The original ACL matched after restoration. The HID parent was removed on close."
+}

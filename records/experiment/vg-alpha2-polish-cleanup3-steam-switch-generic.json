@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "vg-alpha2-polish-cleanup3-steam-switch-generic",
+  "kind": "virtual_host_run",
+  "status": "blocked",
+  "sources": [
+    "xbox-cgap-kernel-hid-generic",
+    "steam-client-udev-60-steam-input"
+  ],
+  "fixtures": [],
+  "procedure": "Virtualgamepad 3a6169cbf4bbbfa47e32d9142425028f5bc7b19b. Passed the fresh Bluetooth DualSense Steam listing preflight, then opened one USB-bus UHID Switch Pro on hid-generic. Checked the Controller page and attributed file descriptors by owned hidraw path.",
+  "semantic_outcome": "Steam opened the exact owned hidraw node. The Switch Pro was absent from the Controller page and two type 147 decode errors appeared during the session. A neutral tester response could not be evaluated. The owned HID parent was removed."
+}
